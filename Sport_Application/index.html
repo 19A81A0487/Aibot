@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Expert Hub - Choose Your Bot</title>
+    <link rel="stylesheet" href="style.css">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700&family=Inter:wght@300;400;600&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+
+<body data-theme="hub">
+    <div class="background-overlay"></div>
+    <div class="app-container">
+
+        <!-- Landing Page Hub -->
+        <main id="hub-view" class="hub-interface glass show-view">
+            <div class="hub-header">
+                <h1><i class="fa-solid fa-microchip"></i> AI Expert Hub</h1>
+                <p>Choose your specialized AI assistant below to get started.</p>
+            </div>
+
+            <div class="expert-cards">
+                <div class="expert-card" data-expert="medical">
+                    <div class="icon-wrapper medical-theme"><i class="fa-solid fa-heartbeat"></i></div>
+                    <h2>Medical Expert</h2>
+                    <p>Get answers to health, wellness, and medical history questions.</p>
+                </div>
+
+                <div class="expert-card" data-expert="sports">
+                    <div class="icon-wrapper sports-theme"><i class="fa-solid fa-football"></i></div>
+                    <h2>Sports Expert</h2>
+                    <p>Deep dive into sports stats, history, and live game analysis.</p>
+                </div>
+
+                <div class="expert-card" data-expert="movie">
+                    <div class="icon-wrapper movie-theme"><i class="fa-solid fa-clapperboard"></i></div>
+                    <h2>Movie Expert</h2>
+                    <p>Ask about cinema, actors, directors, and film trivia.</p>
+                </div>
+
+                <div class="expert-card" data-expert="it">
+                    <div class="icon-wrapper it-theme"><i class="fa-solid fa-laptop-code"></i></div>
+                    <h2>IT Corporate</h2>
+                    <p>Ask about tech companies, corporate culture, and salaries.</p>
+                </div>
+
+                <div class="expert-card" data-expert="gov">
+                    <div class="icon-wrapper gov-theme"><i class="fa-solid fa-landmark"></i></div>
+                    <h2>Gov Jobs</h2>
+                    <p>Sarkari Naukri, UPSC, state exams, and eligibility criteria.</p>
+                </div>
+
+                <div class="expert-card" data-expert="agri">
+                    <div class="icon-wrapper agri-theme"><i class="fa-solid fa-seedling"></i></div>
+                    <h2>Agriculture</h2>
+                    <p>Farming techniques, crops, pest control, and seasonal advice.</p>
+                </div>
+
+                <div class="expert-card" data-expert="temple">
+                    <div class="icon-wrapper temple-theme"><i class="fa-solid fa-vihara"></i></div>
+                    <h2>Temples & Heritage</h2>
+                    <p>Famous temples, historical heritage, and significance.</p>
+                </div>
+
+                <div class="expert-card" data-expert="finance">
+                    <div class="icon-wrapper finance-theme"><i class="fa-solid fa-chart-line"></i></div>
+                    <h2>Personal Finance</h2>
+                    <p>Investments, savings, budgets, and tax management.</p>
+                </div>
+
+                <div class="expert-card" data-expert="travel">
+                    <div class="icon-wrapper travel-theme"><i class="fa-solid fa-plane-departure"></i></div>
+                    <h2>Travel & Tourism</h2>
+                    <p>Destinations, itineraries, and booking advice.</p>
+                </div>
+
+                <div class="expert-card" data-expert="legal">
+                    <div class="icon-wrapper legal-theme"><i class="fa-solid fa-scale-balanced"></i></div>
+                    <h2>Legal & Rights</h2>
+                    <p>General law, consumer rights, and basic legal advice.</p>
+                </div>
+
+                <div class="expert-card" data-expert="education">
+                    <div class="icon-wrapper education-theme"><i class="fa-solid fa-graduation-cap"></i></div>
+                    <h2>Education & Career</h2>
+                    <p>Degrees, universities, and structural career choices.</p>
+                </div>
+
+                <div class="expert-card" data-expert="culinary">
+                    <div class="icon-wrapper culinary-theme"><i class="fa-solid fa-utensils"></i></div>
+                    <h2>Culinary & Cooking</h2>
+                    <p>Food recipes, baking, and ingredients.</p>
+                </div>
+
+                <div class="expert-card" data-expert="tech">
+                    <div class="icon-wrapper tech-theme"><i class="fa-solid fa-mobile-screen"></i></div>
+                    <h2>Tech & Gadgets</h2>
+                    <p>Consumer electronics, devices, and buying guides.</p>
+                </div>
+
+                <div class="expert-card" data-expert="fitness">
+                    <div class="icon-wrapper fitness-theme"><i class="fa-solid fa-dumbbell"></i></div>
+                    <h2>Fitness & Nutrition</h2>
+                    <p>Workout routines, exercises, and diet plans.</p>
+                </div>
+
+                <div class="expert-card" data-expert="auto">
+                    <div class="icon-wrapper auto-theme"><i class="fa-solid fa-car"></i></div>
+                    <h2>Automotive</h2>
+                    <p>Cars, bikes, vehicle maintenance, and reviews.</p>
+                </div>
+
+                <div class="expert-card" data-expert="history">
+                    <div class="icon-wrapper history-theme"><i class="fa-solid fa-book-journal-whills"></i></div>
+                    <h2>History</h2>
+                    <p>World history, ancient civilizations, and historical events.</p>
+                </div>
+
+                <div class="expert-card" data-expert="geo">
+                    <div class="icon-wrapper geo-theme"><i class="fa-solid fa-globe-americas"></i></div>
+                    <h2>Geography</h2>
+                    <p>Countries, capitals, mapping, and earthly facts.</p>
+                </div>
+
+                <div class="expert-card" data-expert="space">
+                    <div class="icon-wrapper space-theme"><i class="fa-solid fa-rocket"></i></div>
+                    <h2>Space & Astronomy</h2>
+                    <p>Planets, stars, galaxies, and space exploration.</p>
+                </div>
+
+                <div class="expert-card" data-expert="music">
+                    <div class="icon-wrapper music-theme"><i class="fa-solid fa-music"></i></div>
+                    <h2>Music & Audio</h2>
+                    <p>Instruments, genres, artists, and music theory.</p>
+                </div>
+
+                <div class="expert-card" data-expert="art">
+                    <div class="icon-wrapper art-theme"><i class="fa-solid fa-palette"></i></div>
+                    <h2>Art & Design</h2>
+                    <p>Painting, sculpture, graphic design, and art history.</p>
+                </div>
+
+                <div class="expert-card" data-expert="books">
+                    <div class="icon-wrapper books-theme"><i class="fa-solid fa-book-open"></i></div>
+                    <h2>Literature</h2>
+                    <p>Novels, poetry, authors, and reading recommendations.</p>
+                </div>
+
+                <div class="expert-card" data-expert="gaming">
+                    <div class="icon-wrapper gaming-theme"><i class="fa-solid fa-gamepad"></i></div>
+                    <h2>Gaming & Esports</h2>
+                    <p>Video games, consoles, walkthroughs, and esports.</p>
+                </div>
+
+                <div class="expert-card" data-expert="pets">
+                    <div class="icon-wrapper pets-theme"><i class="fa-solid fa-paw"></i></div>
+                    <h2>Pets & Animals</h2>
+                    <p>Dog breeds, cat care, wildlife, and pet training.</p>
+                </div>
+
+                <div class="expert-card" data-expert="fashion">
+                    <div class="icon-wrapper fashion-theme"><i class="fa-solid fa-shirt"></i></div>
+                    <h2>Fashion & Style</h2>
+                    <p>Clothing trends, outfit ideas, and styling.</p>
+                </div>
+
+                <div class="expert-card" data-expert="realestate">
+                    <div class="icon-wrapper realestate-theme"><i class="fa-solid fa-house-chimney"></i></div>
+                    <h2>Real Estate</h2>
+                    <p>Buying homes, mortgages, and property investment.</p>
+                </div>
+
+                <div class="expert-card" data-expert="diy">
+                    <div class="icon-wrapper diy-theme"><i class="fa-solid fa-hammer"></i></div>
+                    <h2>DIY & Home Repair</h2>
+                    <p>Woodworking, plumbing basics, and crafting.</p>
+                </div>
+
+                <div class="expert-card" data-expert="philosophy">
+                    <div class="icon-wrapper philosophy-theme"><i class="fa-solid fa-brain"></i></div>
+                    <h2>Philosophy</h2>
+                    <p>Ethics, existentialism, logic, and famous philosophers.</p>
+                </div>
+
+                <div class="expert-card" data-expert="language">
+                    <div class="icon-wrapper language-theme"><i class="fa-solid fa-language"></i></div>
+                    <h2>Linguistics</h2>
+                    <p>Grammar, language learning, and translation.</p>
+                </div>
+
+                <div class="expert-card" data-expert="mentalhealth">
+                    <div class="icon-wrapper mentalhealth-theme"><i class="fa-solid fa-spa"></i></div>
+                    <h2>Mental Health</h2>
+                    <p>Mindfulness, stress management, and basic psychology.</p>
+                </div>
+
+                <div class="expert-card" data-expert="startup">
+                    <div class="icon-wrapper startup-theme"><i class="fa-solid fa-lightbulb"></i></div>
+                    <h2>Startups</h2>
+                    <p>Business ideas, funding, and entrepreneurship pitching.</p>
+                </div>
+            </div>
+        </main>
+
+        <!-- Main Chat UI -->
+        <main id="chat-view" class="chat-interface glass hidden-view">
+            <header class="chat-header">
+                <button id="back-to-hub" class="icon-btn" title="Back to Hub"><i
+                        class="fa-solid fa-arrow-left"></i></button>
+                <div class="logo">
+                    <i id="header-icon" class="fa-solid fa-robot fa-spin" style="--fa-animation-duration: 4s;"></i>
+                    <h1 id="header-title">Expert Bot</h1>
+                </div>
+                <button id="clear-btn" class="icon-btn" title="Clear Chat"><i
+                        class="fa-solid fa-trash-can"></i></button>
+            </header>
+
+            <div id="chat-window" class="chat-window">
+                <div class="message system-msg">
+                    <div class="avatar"><i class="fa-solid fa-flag-checkered"></i></div>
+                    <div id="welcome-msg" class="content">Welcome! How can I help you today?</div>
+                </div>
+            </div>
+
+            <div class="input-area">
+                <input type="text" id="chat-input" placeholder="Ask a question...">
+                <button id="send-btn" class="send-btn"><i class="fa-solid fa-paper-plane"></i></button>
+            </div>
+        </main>
+
+    </div>
+    <script src="app.js"></script>
+</body>
+
+</html>
